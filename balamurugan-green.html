@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Balamurugan Rathinam — Research Profile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0C2B07;
+  --s1:#0f3309;
+  --s2:#112b09;
+  --s3:#163510;
+  --ink:#f2fbf0;
+  --ink2:#9dc996;
+  --muted:#557050;
+  --bl:#63A35A;
+  --bld:#2E4C2A;
+  --cy:#CFF2C9;
+  --cyd:#9ed494;
+  --line:rgba(255,255,255,.07);
+  --ln2:rgba(255,255,255,.04);
+  --shadow:0 8px 32px rgba(0,0,0,.55);
+  --neu-out:8px 8px 20px rgba(0,0,0,.5),-6px -6px 14px rgba(255,255,255,.025);
+  --neu-in:inset 4px 4px 10px rgba(0,0,0,.45),inset -3px -3px 8px rgba(255,255,255,.02);
+  --glass:rgba(255,255,255,.055);
+  --glass-b:rgba(255,255,255,.09);
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--bg);
+  background-image:
+    radial-gradient(ellipse 80vw 60vh at 10% 0%,rgba(99,163,90,.13),transparent 60%),
+    radial-gradient(ellipse 60vw 50vh at 90% 0%,rgba(207,242,201,.10),transparent 55%),
+    radial-gradient(ellipse 50vw 40vh at 5% 60%,rgba(46,76,42,.12),transparent 55%),
+    radial-gradient(ellipse 40vw 40vh at 95% 75%,rgba(207,242,201,.08),transparent 55%);
+  color:var(--ink);
+  font-family:"Plus Jakarta Sans",sans-serif;
+  font-size:15px;line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+.w{max-width:1160px;margin:0 auto;padding:0 40px}
+
+/* ── molecule bg pattern ── */
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:
+    radial-gradient(circle at 1px 1px,rgba(99,163,90,.07) 1px,transparent 1px);
+  background-size:40px 40px;
+}
+
+/* ── decorative chemistry icons (side rails) ── */
+.chem-rail{
+  position:absolute;pointer-events:none;opacity:.12;
+  display:flex;align-items:center;justify-content:center;
+}
+.chem-rail svg{stroke:var(--cy);fill:none;stroke-width:1.2;}
+@media(max-width:1280px){.chem-rail{opacity:.06}}
+@media(max-width:900px){.chem-rail{display:none}}
+
+/* ── NAV ── */
+nav{
+  position:sticky;top:0;z-index:100;
+  background:rgba(6,13,30,.82);backdrop-filter:blur(18px);
+  border-bottom:1px solid var(--line);
+}
+.nav-inner{display:flex;align-items:center;justify-content:space-between;height:60px;}
+.nav-brand{display:flex;align-items:center;gap:10px;text-decoration:none;}
+.nav-avatar{display:none;}
+.nav-label{font-size:13px;font-weight:800;color:var(--ink);}
+.nav-label span{display:block;font-size:10px;font-weight:400;color:var(--muted);font-family:"IBM Plex Mono",monospace;margin-top:1px;}
+.nav-links{display:flex;gap:6px;align-items:center;}
+.nav-links a{
+  text-decoration:none;color:var(--ink2);font-size:11.5px;font-weight:500;
+  padding:5px 10px;border-radius:7px;transition:all .15s;
+  display:flex;align-items:baseline;gap:4px;
+}
+.nav-links a em{font-family:"IBM Plex Mono",monospace;font-style:normal;font-size:9.5px;color:var(--cy);margin-right:1px;}
+.nav-links a:hover{color:#fff;background:rgba(255,255,255,.06)}
+.nav-cta{
+  display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+  background:linear-gradient(90deg,var(--bl),var(--cy));
+  color:#0C2B07;padding:7px 16px;border-radius:8px;font-size:12px;font-weight:700;
+  box-shadow:0 4px 16px rgba(99,163,90,.22);white-space:nowrap;
+}
+@media(max-width:900px){
+  .nav-links{display:none}
+  .nav-cta{padding:6px 12px;font-size:11px}
+}
+
+/* ── HERO ── */
+.hero{
+  position:relative;padding:56px 0 0;overflow:hidden;z-index:1;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1fr auto;gap:40px;align-items:center;
+  position:relative;z-index:2;
+}
+.hero-pill{
+  display:inline-flex;align-items:center;gap:8px;margin-bottom:22px;
+  background:rgba(46,76,42,.35);border:1px solid rgba(99,163,90,.25);
+  padding:6px 14px;border-radius:99px;
+  font-family:"IBM Plex Mono",monospace;font-size:11px;color:#CFF2C9;letter-spacing:.03em;
+}
+.hero-pill::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--cy);box-shadow:0 0 8px rgba(207,242,201,.6);}
+.hero-h1{
+  font-size:clamp(36px,5vw,62px);font-weight:800;line-height:1.04;
+  letter-spacing:-.025em;color:#fff;margin-bottom:18px;
+}
+.hero-h1 span{
+  background:linear-gradient(92deg,var(--cy) 0%,#a8e89e 60%,var(--cy) 100%);
+  background-size:200%;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:shimmer 4s linear infinite;
+}
+@keyframes shimmer{from{background-position:0%}to{background-position:200%}}
+.hero-p{font-size:15px;color:var(--ink2);line-height:1.75;max-width:520px;margin-bottom:28px;}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;}
+.btn-a{
+  display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+  background:linear-gradient(90deg,var(--bl),var(--cy));
+  color:#0C2B07;padding:12px 22px;border-radius:10px;font-size:13px;font-weight:700;
+  box-shadow:0 6px 22px rgba(207,242,201,.18);
+}
+.btn-b{
+  display:inline-flex;align-items:center;gap:6px;text-decoration:none;
+  background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);
+  color:#fff;padding:12px 22px;border-radius:10px;font-size:13px;font-weight:600;
+}
+
+/* photo ring */
+.hero-photo{flex-shrink:0;display:flex;flex-direction:column;align-items:center;gap:10px;}
+.photo-ring{
+  width:160px;height:160px;border-radius:50%;padding:4px;
+  background:conic-gradient(from 200deg,var(--bl),var(--cy),var(--bl));
+  box-shadow:0 0 0 1px rgba(99,163,90,.2),0 16px 40px rgba(0,0,0,.6);
+}
+.photo-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid var(--s1);}
+.photo-cap{text-align:center;}
+.photo-cap b{display:block;font-size:13px;font-weight:700;color:#fff;}
+.photo-cap small{display:block;font-size:10.5px;color:var(--muted);font-family:"IBM Plex Mono",monospace;}
+@media(max-width:640px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-photo{flex-direction:row;gap:16px;margin-top:6px;}
+  .photo-ring{width:70px;height:70px;}
+}
+
+/* hero art */
+.hero-art{
+  width:100%;height:clamp(200px,28vw,340px);
+  position:relative;z-index:2;margin-top:32px;
+  -webkit-mask-image:linear-gradient(to bottom,black 65%,transparent 100%);
+  mask-image:linear-gradient(to bottom,black 65%,transparent 100%);
+}
+.hero-art svg{width:100%;height:100%;}
+
+/* glass pillars */
+.pillars{
+  position:relative;z-index:2;margin-top:-52px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding-bottom:60px;
+}
+.pillar{
+  background:rgba(255,255,255,.055);backdrop-filter:blur(20px);
+  border:1px solid rgba(255,255,255,.1);border-radius:18px;padding:24px;
+  box-shadow:0 16px 40px rgba(0,0,0,.3);
+}
+.pillar-ico{
+  width:40px;height:40px;border-radius:11px;margin-bottom:16px;
+  background:rgba(207,242,201,.12);border:1px solid rgba(207,242,201,.22);
+  display:flex;align-items:center;justify-content:center;color:var(--cy);
+}
+.pillar-tags{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:14px;}
+.pillar-tag{font-size:10px;font-weight:500;color:rgba(255,255,255,.7);background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);padding:3px 9px;border-radius:99px;}
+.pillar h3{font-size:16.5px;font-weight:700;color:#fff;margin-bottom:8px;}
+.pillar p{font-size:12.5px;color:rgba(255,255,255,.58);line-height:1.65;}
+@media(max-width:700px){.pillars{grid-template-columns:1fr;margin-top:-20px;}}
+
+/* ── BENTO ── */
+.bento{padding:56px 0 4px;position:relative;z-index:1;}
+.bento-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;}
+.bc{
+  background:var(--s1);border:1px solid var(--line);border-radius:18px;
+  padding:22px;position:relative;overflow:hidden;
+  box-shadow:var(--neu-out);
+}
+.bc.w2{grid-column:span 2;}
+.bc.w3{grid-column:span 3;}
+.bc.w6{grid-column:span 6;}
+.bc-n{font-family:"Plus Jakarta Sans",sans-serif;font-weight:800;font-size:34px;color:var(--cy);line-height:1;}
+.bc-l{font-size:11px;font-weight:500;color:var(--ink2);margin-top:5px;letter-spacing:.02em;}
+.bc-sub{font-size:12px;color:var(--muted);margin-top:10px;line-height:1.6;}
+.bc-glow{position:absolute;right:-24px;top:-24px;width:100px;height:100px;border-radius:50%;background:radial-gradient(circle,rgba(99,163,90,.2),transparent 70%);}
+.bc-glow2{position:absolute;right:-24px;top:-24px;width:100px;height:100px;border-radius:50%;background:radial-gradient(circle,rgba(207,242,201,.15),transparent 70%);}
+
+/* solar cell diagram panel */
+.bc-art{padding:16px 18px;display:flex;flex-direction:column;}
+.bc-art svg{flex:1;width:100%;}
+.bc-art-cap{font-family:"IBM Plex Mono",monospace;font-size:9.5px;color:var(--muted);letter-spacing:.05em;text-transform:uppercase;margin-top:8px;text-align:center;}
+
+/* ticker */
+.ticker{background:var(--s1);border-radius:16px;padding:15px 0;overflow:hidden;border:1px solid var(--line);box-shadow:var(--neu-out);}
+.ticker-t{display:flex;width:max-content;animation:tx 36s linear infinite;}
+.ticker-t span{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--ink2);padding:0 22px;white-space:nowrap;display:flex;align-items:center;gap:22px;}
+.ticker-t span::after{content:"◆";color:var(--cy);font-size:7px;opacity:.7;}
+@keyframes tx{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+@media(max-width:900px){
+  .bento-grid{grid-template-columns:repeat(2,1fr);}
+  .bc.w2,.bc.w3{grid-column:span 2;}
+  .bc.w6{grid-column:span 2;}
+}
+@media(max-width:520px){
+  .bento-grid{grid-template-columns:1fr;}
+  .bc.w2,.bc.w3,.bc.w6{grid-column:span 1;}
+}
+
+/* ── SECTION SHARED ── */
+section{padding:62px 0;border-bottom:1px solid var(--line);position:relative;z-index:1;}
+section:last-of-type{border-bottom:none}
+.sh{display:flex;align-items:baseline;gap:12px;margin-bottom:32px;}
+.sh-n{font-family:"IBM Plex Mono",monospace;font-size:12px;font-weight:600;color:var(--cy);}
+.sh-t{font-size:22px;font-weight:800;color:#fff;letter-spacing:-.01em;}
+.sh-rule{flex:1;height:1px;background:var(--line);}
+.snote{font-size:12px;color:var(--muted);margin:-18px 0 26px;}
+
+/* ── PROFILE STRIP ── */
+.profile-strip{
+  padding:52px 0;border-bottom:1px solid var(--line);position:relative;z-index:1;
+}
+.profile-inner{display:grid;grid-template-columns:1.3fr 1fr;gap:48px;align-items:start;}
+.profile-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--cy);text-transform:uppercase;letter-spacing:.12em;margin-bottom:12px;}
+.profile-text{font-size:15.5px;color:var(--ink2);line-height:1.8;}
+.profile-text b{color:#fff;}
+.kw-label{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin-bottom:10px;}
+.kws{display:flex;flex-wrap:wrap;gap:8px;}
+.kw{font-size:12px;font-weight:600;color:#CFF2C9;background:rgba(46,76,42,.4);border:1px solid rgba(99,163,90,.3);padding:6px 13px;border-radius:8px;}
+@media(max-width:700px){.profile-inner{grid-template-columns:1fr;gap:26px;}}
+
+/* ── EXPERIENCE ── */
+.exp-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;}
+.exp-c{
+  background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:22px;
+  box-shadow:var(--neu-out);
+}
+.exp-c:hover{border-color:rgba(34,211,238,.25);box-shadow:var(--neu-out),0 0 0 1px rgba(34,211,238,.1);}
+.exp-period{font-family:"IBM Plex Mono",monospace;font-size:11px;font-weight:600;color:var(--cy);}
+.exp-role{font-size:17px;font-weight:700;color:#fff;margin-top:5px;}
+.exp-org{font-size:12.5px;color:var(--ink2);font-weight:500;margin-top:2px;line-height:1.45;}
+.exp-desc{font-size:12.5px;color:var(--muted);margin-top:10px;line-height:1.7;}
+.exp-tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;}
+.etag{font-size:10.5px;color:#CFF2C9;background:rgba(99,163,90,.13);padding:3px 9px;border-radius:6px;}
+@media(max-width:700px){.exp-grid{grid-template-columns:1fr;}}
+
+/* ── EDUCATION ── */
+.edu-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;}
+.edu-c{
+  background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:22px;
+  box-shadow:var(--neu-out);position:relative;overflow:hidden;
+}
+.edu-c::before{content:"";position:absolute;top:0;left:0;right:0;height:3px;background:linear-gradient(90deg,var(--bl),var(--cy));}
+.edu-deg{font-size:21px;font-weight:800;color:#fff;}
+.edu-field{font-size:12px;color:var(--cy);font-weight:600;margin-top:3px;}
+.edu-inst{font-size:12.5px;color:var(--ink2);margin-top:10px;line-height:1.55;}
+.edu-yr{font-family:"IBM Plex Mono",monospace;font-size:10.5px;color:var(--muted);margin-top:10px;}
+.edu-note{font-size:11.5px;color:var(--muted);margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);line-height:1.55;}
+@media(max-width:700px){.edu-grid{grid-template-columns:1fr;}}
+
+/* ── FUNDING TABLE ── */
+.fund-table{width:100%;border-collapse:collapse;}
+.fund-table th{
+  text-align:left;font-family:"IBM Plex Mono",monospace;font-size:10px;
+  font-weight:600;text-transform:uppercase;letter-spacing:.07em;color:var(--muted);
+  padding:0 14px 10px 0;border-bottom:1px solid rgba(255,255,255,.18);
+}
+.fund-table td{
+  padding:14px 14px 14px 0;border-bottom:1px solid var(--ln2);
+  color:var(--ink2);font-size:13.5px;vertical-align:top;
+}
+.fund-table td:first-child{color:#fff;font-weight:600;font-family:"IBM Plex Mono",monospace;font-size:12.5px;}
+.fund-table tr:last-child td{border-bottom:none}
+.pill-done{font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:700;padding:3px 9px;border-radius:5px;background:rgba(99,163,90,.2);color:#CFF2C9;letter-spacing:.04em;}
+.fund-note{margin-top:18px;font-size:12.5px;color:var(--ink2);background:var(--s2);border:1px solid var(--line);border-left:3px solid var(--bl);padding:13px 16px;border-radius:8px;}
+
+/* ── PUBLICATIONS ── */
+.pub-yh{font-family:"IBM Plex Mono",monospace;font-size:11.5px;font-weight:600;color:var(--cy);letter-spacing:.08em;margin:28px 0 10px;padding-bottom:5px;border-bottom:1px solid var(--ln2);}
+.pub-yh:first-child{margin-top:0}
+.pe{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--ln2);}
+.pe:last-child{border-bottom:none}
+.pe-n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);min-width:26px;padding-top:1px;}
+.pe-cite{font-size:13px;color:var(--ink2);line-height:1.65;}
+.pe-cite b{color:#fff;font-weight:600;}
+.pe-cite i{font-style:italic;}
+.pe-m{margin-top:6px;display:flex;gap:7px;flex-wrap:wrap;align-items:center;}
+.mt{font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:600;padding:2px 8px;border-radius:4px;}
+.mif{background:rgba(207,242,201,.14);color:#6ab85e;}
+.mq{background:rgba(46,76,42,.35);color:#CFF2C9;}
+.pe-doi{font-size:11px;font-weight:600;color:var(--cy);text-decoration:none;}
+.pe-doi:hover{text-decoration:underline}
+details.arch{margin-top:22px;}
+details.arch summary{
+  list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;
+  padding:13px 16px;background:var(--s2);border:1px solid var(--line);border-radius:11px;
+  font-size:12.5px;font-weight:700;color:#CFF2C9;user-select:none;
+  box-shadow:var(--neu-out);
+}
+details.arch summary::-webkit-details-marker{display:none}
+details.arch summary::before{
+  content:"+";font-family:"IBM Plex Mono",monospace;font-size:15px;font-weight:700;
+  width:20px;height:20px;display:flex;align-items:center;justify-content:center;
+  border-radius:6px;background:rgba(46,76,42,.35);color:#CFF2C9;flex-shrink:0;
+}
+details.arch[open] summary::before{content:"–";}
+.arch-body{padding:8px 0;}
+
+/* ── CONFERENCES ── */
+.cf-entry{display:flex;gap:12px;padding:12px 0;border-bottom:1px solid var(--ln2);}
+.cf-entry:last-child{border-bottom:none}
+.cf-n{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);min-width:26px;}
+.cf-title{font-size:13px;color:#fff;font-weight:600;display:flex;align-items:center;gap:7px;flex-wrap:wrap;}
+.cf-fmt{font-family:"IBM Plex Mono",monospace;font-size:9px;font-weight:700;color:#CFF2C9;background:rgba(46,76,42,.45);padding:2px 7px;border-radius:4px;letter-spacing:.04em;}
+.cf-detail{font-size:12px;color:var(--muted);margin-top:3px;}
+
+/* ── AWARDS ── */
+.subh{font-family:"IBM Plex Mono",monospace;font-size:10.5px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.08em;margin:28px 0 12px;}
+.subh:first-child{margin-top:0}
+.aw-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;}
+.aw-c{
+  background:var(--s1);border:1px solid var(--line);border-radius:14px;
+  padding:16px 18px;display:flex;gap:12px;align-items:flex-start;
+  box-shadow:var(--neu-out);
+}
+.aw-yr{font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--cy);font-weight:600;min-width:38px;padding-top:2px;}
+.aw-text{font-size:13px;color:var(--ink2);line-height:1.6;}
+.aw-text b{color:#fff;font-weight:600;}
+@media(max-width:700px){.aw-grid{grid-template-columns:1fr;}}
+
+/* ── TEACHING ── */
+.teach-s{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:28px;}
+.ts{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:20px;text-align:center;box-shadow:var(--neu-out);}
+.ts-n{font-size:28px;font-weight:800;color:var(--cy);}
+.ts-l{font-size:11px;color:var(--ink2);margin-top:4px;}
+.course-g{display:grid;grid-template-columns:1fr 1fr;gap:0 24px;}
+.ci{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:10px 0;border-bottom:1px solid var(--ln2);font-size:13px;}
+.ci-en{color:var(--ink2);display:flex;align-items:center;gap:6px;}
+.ci-grad{font-family:"IBM Plex Mono",monospace;font-size:8.5px;font-weight:700;color:#CFF2C9;background:rgba(46,76,42,.45);padding:2px 5px;border-radius:4px;}
+.ci-cn{color:var(--muted);font-size:12px;white-space:nowrap;}
+@media(max-width:700px){
+  .teach-s{grid-template-columns:1fr;}
+  .course-g{grid-template-columns:1fr;}
+}
+
+/* ── EXPERTISE ── */
+.instr-g{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;}
+.ig{
+  background:var(--s1);border:1px solid var(--line);border-radius:14px;
+  padding:16px;display:flex;gap:12px;align-items:flex-start;
+  box-shadow:var(--neu-out);
+}
+.ig-ico{
+  width:34px;height:34px;flex-shrink:0;border-radius:9px;
+  background:linear-gradient(135deg,var(--bl),var(--cy));
+  color:#0C2B07;display:flex;align-items:center;justify-content:center;
+  font-family:"IBM Plex Mono",monospace;font-size:9.5px;font-weight:700;
+}
+.ig-name{font-size:12.5px;font-weight:700;color:#fff;}
+.ig-desc{font-size:11.5px;color:var(--muted);margin-top:2px;}
+@media(max-width:700px){.instr-g{grid-template-columns:1fr;}}
+
+/* ── CONTACT ── */
+.contact-s{
+  padding:72px 0;text-align:center;position:relative;z-index:1;border-bottom:none;
+  background:
+    radial-gradient(ellipse 60vw 40vh at 50% 0%,rgba(207,242,201,.14),transparent 60%);
+}
+.contact-ey{font-family:"IBM Plex Mono",monospace;font-size:11px;color:#CFF2C9;letter-spacing:.12em;text-transform:uppercase;margin-bottom:14px;}
+.contact-h{font-size:clamp(24px,3.5vw,36px);font-weight:800;color:#fff;margin-bottom:10px;}
+.contact-p{font-size:14px;color:var(--ink2);max-width:460px;margin:0 auto 28px;}
+footer{background:var(--s1);border-top:1px solid var(--line);text-align:center;padding:20px;font-family:"IBM Plex Mono",monospace;font-size:11px;color:var(--muted);}
+
+/* ── SECTION ART ACCENT ── */
+.with-accent{position:relative;}
+.sec-accent{
+  position:absolute;right:-10px;top:0;bottom:0;width:200px;
+  display:flex;align-items:center;justify-content:center;
+  opacity:.09;pointer-events:none;
+}
+.sec-accent svg{stroke:var(--cy);fill:none;stroke-width:1;}
+@media(max-width:1100px){.sec-accent{display:none}}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+<div class="w nav-inner">
+  <a class="nav-brand" href="#">
+    <div class="nav-label">Bala<span>甘巴拉 · Assoc. Professor · YunTech</span></div>
+  </a>
+  <div class="nav-links">
+    <a href="#exp"><em>01</em>Experience</a>
+    <a href="#edu"><em>02</em>Education</a>
+    <a href="#fund"><em>03</em>Funding</a>
+    <a href="#pub"><em>04</em>Publications</a>
+    <a href="#conf"><em>05</em>Conferences</a>
+    <a href="#aw"><em>06</em>Awards</a>
+    <a href="#teach"><em>07</em>Teaching</a>
+    <a href="#instr"><em>08</em>Expertise</a>
+  </div>
+  <a class="nav-cta" href="mailto:baladiary@gmail.com">✉ Email</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+<div class="w">
+
+  <!-- decorative organic chemistry SVGs -->
+  <div class="chem-rail" style="left:-80px;top:60px;width:160px;height:160px;">
+    <svg viewBox="0 0 140 140"><g stroke-width="1.2">
+      <polygon points="70,14 100,31 100,65 70,82 40,65 40,31"/>
+      <polygon points="40,65 70,82 70,116 40,133 10,116 10,82"/>
+      <polygon points="100,65 130,82 130,116 100,133 70,116 70,82"/>
+      <circle cx="70" cy="14" r="3" fill="#63A35A" stroke="none"/>
+      <circle cx="100" cy="31" r="3" fill="#63A35A" stroke="none"/>
+      <circle cx="100" cy="65" r="3" fill="#63A35A" stroke="none"/>
+      <circle cx="70" cy="82" r="4" fill="#63A35A" stroke="none"/>
+    </g></svg>
+  </div>
+  <div class="chem-rail" style="right:-70px;top:40px;width:140px;height:180px;">
+    <svg viewBox="0 0 120 160"><g stroke-width="1.1">
+      <path d="M60,20 L80,50 L60,80 L40,50 Z"/>
+      <path d="M60,80 L90,110 M60,80 L30,110"/>
+      <path d="M90,110 L90,140 M30,110 L30,140"/>
+      <circle cx="60" cy="20" r="4" fill="#63A35A" stroke="none"/>
+      <circle cx="80" cy="50" r="3" fill="#2E4C2A" stroke="none"/>
+      <circle cx="40" cy="50" r="3" fill="#2E4C2A" stroke="none"/>
+      <circle cx="60" cy="80" r="4" fill="#63A35A" stroke="none"/>
+      <circle cx="90" cy="110" r="3" fill="#2E4C2A" stroke="none"/>
+      <circle cx="30" cy="110" r="3" fill="#2E4C2A" stroke="none"/>
+      <circle cx="90" cy="140" r="2.5" fill="#63A35A" stroke="none"/>
+      <circle cx="30" cy="140" r="2.5" fill="#63A35A" stroke="none"/>
+    </g></svg>
+  </div>
+
+  <div class="hero-grid">
+    <div>
+      <div class="hero-pill">Dr. Balamurugan Rathinam · 甘巴拉</div>
+      <h1 class="hero-h1">Materials chemistry,<br><span>engineered.</span></h1>
+      <p class="hero-p">Associate Professor, Chemical &amp; Materials Engineering — National Yunlin University of Science &amp; Technology, Taiwan. 20 years across perovskite photovoltaics, molecular sensing, liquid crystals, and self-assembling soft matter.</p>
+      <div class="hero-btns">
+        <a class="btn-a" href="#pub">Publications →</a>
+        <a class="btn-b" href="#exp">Background</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <div class="photo-ring"><img src="data:image/jpeg;base64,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" alt="Dr. Balamurugan Rathinam"></div>
+      <div class="photo-cap"><b>Balamurugan Rathinam</b><small>甘巴拉</small></div>
+    </div>
+  </div>
+
+  <!-- hero chemistry art -->
+  <div class="hero-art">
+    <svg viewBox="0 0 1100 320" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMid meet">
+      <defs>
+        <linearGradient id="gCA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c8f2c0" stop-opacity=".95"/><stop offset=".5" stop-color="#2E4C2A" stop-opacity=".85"/><stop offset="1" stop-color="#0a1730" stop-opacity=".9"/></linearGradient>
+        <linearGradient id="gCB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8eba0" stop-opacity=".9"/><stop offset=".6" stop-color="#1a3a14" stop-opacity=".75"/><stop offset="1" stop-color="#060d1e" stop-opacity=".9"/></linearGradient>
+        <radialGradient id="gCy" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#63A35A" stop-opacity=".28"/><stop offset="1" stop-color="#63A35A" stop-opacity="0"/></radialGradient>
+        <radialGradient id="gBl" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#3d7a35" stop-opacity=".32"/><stop offset="1" stop-color="#3d7a35" stop-opacity="0"/></radialGradient>
+        <filter id="blr"><feGaussianBlur stdDeviation="18"/></filter>
+      </defs>
+      <!-- ambient glow -->
+      <ellipse cx="550" cy="260" rx="340" ry="110" fill="url(#gCy)" filter="url(#blr)"/>
+      <ellipse cx="700" cy="160" rx="220" ry="90" fill="url(#gBl)" filter="url(#blr)"/>
+
+      <!-- left: benzene/aromatic ring (chemosensor motif) -->
+      <g fill="none" stroke="#b2f0aa" stroke-width="1.4" opacity=".8">
+        <polygon points="130,100 155,86.5 180,100 180,127 155,140.5 130,127"/>
+        <polygon points="155,86.5 155,68"/>
+        <circle cx="155" cy="113" r="14" stroke-width="1" stroke-dasharray="4 3"/>
+        <circle cx="130" cy="100" r="4" fill="#CFF2C9" stroke="none"/>
+        <circle cx="155" cy="86.5" r="4" fill="#CFF2C9" stroke="none"/>
+        <circle cx="180" cy="100" r="4" fill="#CFF2C9" stroke="none"/>
+        <circle cx="180" cy="127" r="4" fill="#CFF2C9" stroke="none"/>
+        <circle cx="155" cy="140.5" r="4" fill="#CFF2C9" stroke="none"/>
+        <circle cx="130" cy="127" r="4" fill="#CFF2C9" stroke="none"/>
+        <line x1="130" y1="100" x2="100" y2="84" stroke-dasharray="2 4"/>
+        <circle cx="100" cy="84" r="3" fill="#63A35A" stroke="none"/>
+        <line x1="130" y1="127" x2="100" y2="143" stroke-dasharray="2 4"/>
+        <circle cx="100" cy="143" r="3" fill="#2E4C2A" stroke="none"/>
+        <line x1="180" y1="100" x2="210" y2="84" stroke-dasharray="2 4"/>
+        <circle cx="210" cy="84" r="3" fill="#63A35A" stroke="none"/>
+        <line x1="155" y1="68" x2="155" y2="48" stroke-dasharray="2 4"/>
+        <circle cx="155" cy="48" r="3" fill="#2E4C2A" stroke="none"/>
+      </g>
+      <text x="64" y="88" fill="#b2f0aa" font-family="IBM Plex Mono" font-size="10" opacity=".6">Rh</text>
+      <text x="208" y="78" fill="#b2f0aa" font-family="IBM Plex Mono" font-size="10" opacity=".6">N</text>
+      <text x="152" y="44" fill="#b2f0aa" font-family="IBM Plex Mono" font-size="10" opacity=".6">Cu²⁺</text>
+
+      <!-- center: perovskite crystal shards -->
+      <polygon points="400,80 380,210 384,310 416,310 420,210" fill="url(#gCB)" stroke="#c0eeb8" stroke-width="1.1" opacity=".92"/>
+      <polygon points="470,45 447,196 452,310 492,310 497,196" fill="url(#gCA)" stroke="#d8f8d0" stroke-width="1.3"/>
+      <polygon points="560,28 534,190 540,310 584,310 590,190" fill="url(#gCA)" stroke="#eafce6" stroke-width="1.4"/>
+      <polygon points="640,60 622,210 626,310 658,310 662,210" fill="url(#gCB)" stroke="#c0eeb8" stroke-width="1.1" opacity=".9"/>
+      <polygon points="710,90 695,230 699,310 725,310 729,230" fill="url(#gCB)" stroke="#a8dca0" stroke-width="1" opacity=".85"/>
+      <!-- specular streaks -->
+      <rect x="548" y="80" width="5" height="200" fill="#fff" opacity=".28" rx="3" transform="rotate(3 550 180)"/>
+      <rect x="477" y="100" width="4" height="160" fill="#fff" opacity=".2" rx="2" transform="rotate(-2 479 180)"/>
+      <rect x="413" y="120" width="3" height="130" fill="#fff" opacity=".18" rx="2" transform="rotate(2 414 185)"/>
+
+      <!-- right: n-i-p perovskite schematic -->
+      <g opacity=".85" stroke="#a8dca0" stroke-width=".9" fill="none">
+        <rect x="820" y="90" width="220" height="14" fill="#2E4C2A" fill-opacity=".35" stroke="#c0eeb8"/>
+        <rect x="820" y="104" width="220" height="16" fill="#63A35A" fill-opacity=".25"/>
+        <rect x="820" y="120" width="220" height="56" fill="#2E4C2A" fill-opacity=".4" stroke="#c0eeb8" stroke-width="1.1"/>
+        <!-- hatch in perovskite -->
+        <g stroke="#c0eeb8" stroke-width=".5" opacity=".5">
+          <line x1="835" y1="130" x2="855" y2="155"/><line x1="860" y1="124" x2="886" y2="156"/>
+          <line x1="895" y1="124" x2="921" y2="156"/><line x1="930" y1="124" x2="956" y2="156"/>
+          <line x1="965" y1="130" x2="985" y2="155"/>
+        </g>
+        <rect x="820" y="176" width="220" height="16" fill="#63A35A" fill-opacity=".22"/>
+        <rect x="820" y="192" width="220" height="14" fill="#2E4C2A" fill-opacity=".32" stroke="#c0eeb8"/>
+      </g>
+      <text x="1050" y="101" fill="#a8dca0" font-family="IBM Plex Mono" font-size="9">Au</text>
+      <text x="1050" y="117" fill="#a8dca0" font-family="IBM Plex Mono" font-size="9">HTL</text>
+      <text x="1050" y="154" fill="#eafce6" font-family="IBM Plex Mono" font-size="9" font-weight="600">Perovskite</text>
+      <text x="1050" y="188" fill="#a8dca0" font-family="IBM Plex Mono" font-size="9">ETL</text>
+      <text x="1050" y="202" fill="#7fa8c9" font-family="IBM Plex Mono" font-size="9">FTO</text>
+      <!-- photon arrow -->
+      <line x1="930" y1="50" x2="930" y2="80" stroke="#b2f0aa" stroke-width="1.4"/>
+      <polygon points="930,88 925,76 935,76" fill="#b2f0aa"/>
+      <text x="870" y="46" fill="#b2f0aa" font-family="IBM Plex Mono" font-size="10">hv (solar photon)</text>
+
+      <!-- floating atoms -->
+      <g fill="#CFF2C9">
+        <circle cx="300" cy="60" r="2" opacity=".5"/>
+        <circle cx="760" cy="50" r="2.5" opacity=".4"/>
+        <circle cx="800" cy="150" r="1.5" opacity=".4"/>
+        <circle cx="260" cy="200" r="2" opacity=".4"/>
+      </g>
+    </svg>
+  </div>
+
+  <!-- glass research pillars -->
+  <div class="pillars">
+    <div class="pillar">
+      <div class="pillar-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
+      <div class="pillar-tags"><span class="pillar-tag">Defect Passivation</span><span class="pillar-tag">ETL Engineering</span><span class="pillar-tag">MAPbI₃</span></div>
+      <h3>Perovskite Photovoltaics</h3>
+      <p>n-i-p device engineering via interfacial passivation, amino-acid interlayers, and curcumin-derived MoS₂ ETLs. DSSC exceeding 8% efficiency in low-temperature fabrication.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="2.2"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/></svg></div>
+      <div class="pillar-tags"><span class="pillar-tag">Turn-On Fluorescence</span><span class="pillar-tag">Click Chemistry</span><span class="pillar-tag">Ion Selectivity</span></div>
+      <h3>Molecular Chemosensors</h3>
+      <p>Rhodamine &amp; triazole-based colorimetric/fluorescent sensors for Pd²⁺, Cu²⁺, Zn²⁺, Sn²⁺, Au³⁺ and oxalate detection in aqueous media.</p>
+    </div>
+    <div class="pillar">
+      <div class="pillar-ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 13c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/><path d="M3 19c2-2 4-2 6 0s4 2 6 0 4-2 6 0"/></svg></div>
+      <div class="pillar-tags"><span class="pillar-tag">Self-Assembly</span><span class="pillar-tag">Photoresponsive</span><span class="pillar-tag">Cholesteric LCs</span></div>
+      <h3>Soft Matter &amp; Liquid Crystals</h3>
+      <p>Azobenzene-cholesteryl &amp; curcumin organogelators with reversible sol–gel transitions; photoreactive liquid crystalline polyesters; photonic bandgap materials.</p>
+    </div>
+  </div>
+
+</div>
+</header>
+
+<!-- BENTO STATS -->
+<section class="bento" style="border-bottom:1px solid var(--line);">
+<div class="w">
+<div class="bento-grid">
+
+  <div class="bc w3">
+    <div class="bc-glow"></div>
+    <div class="bc-n">56</div>
+    <div class="bc-l">Peer-reviewed publications</div>
+    <div class="bc-sub">2006 – 2026 · Perovskite photovoltaics, chemosensors, organogelators, liquid crystalline polymers.</div>
+  </div>
+
+  <div class="bc w3 bc-art">
+    <svg viewBox="0 0 340 165" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="sA" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a8dca0"/><stop offset="1" stop-color="#2E4C2A" stop-opacity=".8"/></linearGradient>
+        <linearGradient id="sB" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3d7a35" stop-opacity=".5"/><stop offset="1" stop-color="#1a3a14" stop-opacity=".7"/></linearGradient>
+      </defs>
+      <!-- sunlight -->
+      <line x1="170" y1="4" x2="170" y2="28" stroke="#b2f0aa" stroke-width="1.4"/>
+      <polygon points="170,32 165,24 175,24" fill="#b2f0aa"/>
+      <text x="178" y="17" fill="#b2f0aa" font-family="IBM Plex Mono" font-size="9.5">hv</text>
+      <!-- electron flow arrow -->
+      <line x1="55" y1="140" x2="55" y2="158" stroke="#b2f0aa" stroke-width="1.2" stroke-dasharray="2 3"/>
+      <polygon points="55,163 50,155 60,155" fill="#b2f0aa"/>
+      <text x="36" y="163" fill="#b2f0aa" font-family="IBM Plex Mono" font-size="9">e⁻</text>
+      <!-- hole flow -->
+      <line x1="285" y1="35" x2="285" y2="12" stroke="#c2e8bb" stroke-width="1.2" stroke-dasharray="2 3"/>
+      <polygon points="285,8 280,16 290,16" fill="#c2e8bb"/>
+      <text x="268" y="8" fill="#c2e8bb" font-family="IBM Plex Mono" font-size="9">h⁺</text>
+      <!-- layers -->
+      <rect x="50" y="34" width="240" height="11" fill="url(#sA)" stroke="#c0eeb8" stroke-width=".6"/>
+      <text x="298" y="44" fill="#d4f5d0" font-family="IBM Plex Mono" font-size="8.5">Au electrode</text>
+      <rect x="50" y="45" width="240" height="13" fill="#2E4C2A" fill-opacity=".45" stroke="#a8dca0" stroke-width=".5"/>
+      <text x="298" y="56" fill="#a8dca0" font-family="IBM Plex Mono" font-size="8.5">Hole Transport (HTL)</text>
+      <rect x="50" y="58" width="240" height="52" fill="url(#sB)" stroke="#c0eeb8" stroke-width=".8"/>
+      <g stroke="#c0eeb8" stroke-width=".5" opacity=".45">
+        <line x1="64" y1="68" x2="82" y2="92"/><line x1="96" y1="62" x2="118" y2="92"/>
+        <line x1="132" y1="64" x2="155" y2="94"/><line x1="168" y1="62" x2="190" y2="92"/>
+        <line x1="204" y1="64" x2="226" y2="94"/><line x1="240" y1="62" x2="262" y2="92"/>
+      </g>
+      <text x="150" y="88" fill="#eafce6" font-family="IBM Plex Mono" font-size="9.5" font-weight="600" text-anchor="middle">MAPbI₃ Perovskite</text>
+      <rect x="50" y="110" width="240" height="13" fill="#63A35A" fill-opacity=".3" stroke="#a8dca0" stroke-width=".5"/>
+      <text x="298" y="122" fill="#a8dca0" font-family="IBM Plex Mono" font-size="8.5">Electron Transport (ETL)</text>
+      <rect x="50" y="123" width="240" height="11" fill="#0c2407" stroke="#4a6fa5" stroke-width=".6"/>
+      <text x="298" y="132" fill="#7aaa74" font-family="IBM Plex Mono" font-size="8.5">FTO Glass Substrate</text>
+    </svg>
+    <div class="bc-art-cap">n-i-p Perovskite Solar Cell — Layer Architecture</div>
+  </div>
+
+  <div class="bc w2">
+    <div class="bc-glow2"></div>
+    <div class="bc-n">19</div>
+    <div class="bc-l">Conference presentations</div>
+  </div>
+  <div class="bc w2">
+    <div class="bc-n">4</div>
+    <div class="bc-l">Research grants as PI</div>
+  </div>
+  <div class="bc w2">
+    <div class="bc-n">NT$3.76M</div>
+    <div class="bc-l">Funding secured (NSTC/MOST)</div>
+  </div>
+  <div class="bc w6" style="padding:0;">
+    <div class="ticker">
+      <div class="ticker-t">
+        <span>Langmuir</span><span>ACS Energy &amp; Fuels</span><span>Coordination Chemistry Reviews</span><span>Soft Matter</span><span>Analyst</span><span>Nanomaterials</span><span>ACS Applied Energy Materials</span><span>Int'l J. Biological Macromolecules</span><span>J. Environmental Chemical Engineering</span><span>Polyhedron</span><span>New Journal of Chemistry</span><span>J. Taiwan Institute of Chemical Engineers</span><span>Biomass and Bioenergy</span><span>Micromachines</span><span>Chemosensors</span><span>Tetrahedron</span><span>ACS Applied Bio Materials</span><span>Polymers for Advanced Technologies</span>
+        <span>Langmuir</span><span>ACS Energy &amp; Fuels</span><span>Coordination Chemistry Reviews</span><span>Soft Matter</span><span>Analyst</span><span>Nanomaterials</span><span>ACS Applied Energy Materials</span><span>Int'l J. Biological Macromolecules</span><span>J. Environmental Chemical Engineering</span><span>Polyhedron</span><span>New Journal of Chemistry</span><span>J. Taiwan Institute of Chemical Engineers</span><span>Biomass and Bioenergy</span><span>Micromachines</span><span>Chemosensors</span><span>Tetrahedron</span><span>ACS Applied Bio Materials</span><span>Polymers for Advanced Technologies</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+<!-- PROFILE -->
+<div class="profile-strip">
+<div class="w">
+  <div class="profile-inner">
+    <div>
+      <div class="profile-label">Profile</div>
+      <p class="profile-text">Dr. Balamurugan Rathinam is an <b>Associate Professor</b> in the Department of Chemical and Materials Engineering at <b>National Yunlin University of Science and Technology (YunTech)</b>, Taiwan. He earned his Ph.D. in Chemistry from Anna University, Chennai (2008), and held postdoctoral appointments at Ewha Womans University, South Korea, and National Cheng Kung University, Taiwan, before joining YunTech in 2018. He holds an Alien Permanent Resident Certificate (APRC) in Taiwan.</p>
+    </div>
+    <div>
+      <div class="kw-label">Research Interests</div>
+      <div class="kws">
+        <span class="kw">Perovskite Solar Cells</span>
+        <span class="kw">Chemosensors</span>
+        <span class="kw">Organogelators</span>
+        <span class="kw">Liquid Crystalline Polymers</span>
+        <span class="kw">Supramolecular Self-Assembly</span>
+      </div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- EXPERIENCE -->
+<section id="exp" class="with-accent">
+<div class="sec-accent"><svg viewBox="0 0 180 400"><g stroke-width="1.2">
+  <circle cx="90" cy="50" r="24"/><circle cx="90" cy="50" r="10"/>
+  <line x1="90" y1="14" x2="90" y2="2"/><line x1="90" y1="86" x2="90" y2="98"/>
+  <line x1="54" y1="50" x2="42" y2="50"/><line x1="126" y1="50" x2="138" y2="50"/>
+  <line x1="65" y1="25" x2="57" y2="17"/><line x1="115" y1="25" x2="123" y2="17"/>
+  <line x1="65" y1="75" x2="57" y2="83"/><line x1="115" y1="75" x2="123" y2="83"/>
+  <path d="M30,160 L60,140 L60,110 L90,90"/><path d="M60,140 L40,120"/>
+  <path d="M90,90 L90,70"/><path d="M90,90 L115,75"/>
+  <circle cx="30" cy="160" r="3" fill="#63A35A" stroke="none"/>
+  <circle cx="60" cy="140" r="3" fill="#63A35A" stroke="none"/>
+  <circle cx="60" cy="110" r="3" fill="#63A35A" stroke="none"/>
+  <circle cx="90" cy="90" r="4" fill="#63A35A" stroke="none"/>
+  <circle cx="40" cy="120" r="2.5" fill="#2E4C2A" stroke="none"/>
+  <circle cx="90" cy="70" r="2.5" fill="#2E4C2A" stroke="none"/>
+  <circle cx="115" cy="75" r="2.5" fill="#2E4C2A" stroke="none"/>
+  <!-- azobenzene motif bottom -->
+  <path d="M50,260 L90,290 L130,260 L130,220 L90,190 L50,220 Z"/>
+  <path d="M90,260 L90,290" stroke-dasharray="3 4"/>
+  <circle cx="50" cy="260" r="3" fill="#63A35A" stroke="none"/><circle cx="130" cy="260" r="3" fill="#63A35A" stroke="none"/>
+  <circle cx="50" cy="220" r="3" fill="#2E4C2A" stroke="none"/><circle cx="130" cy="220" r="3" fill="#2E4C2A" stroke="none"/>
+  <circle cx="90" cy="190" r="4" fill="#63A35A" stroke="none"/>
+  <circle cx="90" cy="290" r="2.5" fill="#2E4C2A" stroke="none"/>
+</g></svg></div>
+<div class="w">
+  <div class="sh"><span class="sh-n">01</span><span class="sh-t">Professional Experience</span><span class="sh-rule"></span></div>
+  <div class="exp-grid">
+    <div class="exp-c">
+      <div class="exp-period">AUG 2023 — PRESENT</div>
+      <div class="exp-role">Associate Professor</div>
+      <div class="exp-org">National Yunlin University of Science and Technology, Taiwan</div>
+      <div class="exp-desc">18 teaching credits per year across undergraduate, postgraduate, and doctoral levels. Supervises student research projects, leads grant-funded research, and develops collaborations with foreign universities.</div>
+      <div class="exp-tags"><span class="etag">Teaching</span><span class="etag">Research Leadership</span><span class="etag">Grant Acquisition</span><span class="etag">International Collaboration</span></div>
+    </div>
+    <div class="exp-c">
+      <div class="exp-period">FEB 2018 — JUL 2023</div>
+      <div class="exp-role">Assistant Professor</div>
+      <div class="exp-org">National Yunlin University of Science and Technology, Taiwan</div>
+      <div class="exp-desc">Independently guided more than 15 graduate students through thesis research, writing, and submission. Developed and delivered courses in nanochemistry, green technology, and advanced polymer chemistry.</div>
+      <div class="exp-tags"><span class="etag">Graduate Supervision</span><span class="etag">Curriculum Development</span></div>
+    </div>
+    <div class="exp-c">
+      <div class="exp-period">DEC 2009 — JAN 2018</div>
+      <div class="exp-role">Post-Doctoral Fellow</div>
+      <div class="exp-org">Optoelectronic Laboratory, Dept. of Chemical Engineering, National Cheng Kung University, Tainan — under Prof. Jui-Hsiang Liu</div>
+      <div class="exp-desc">Click-chemistry-assisted rhodamine and triazole-based chemosensors; chiral nematic side-chain copolymers; supramolecular liquid crystals with photoreactive groups; thermal and photo-induced reversible organogels.</div>
+      <div class="exp-tags"><span class="etag">Click Chemistry</span><span class="etag">Chemosensors</span><span class="etag">Liquid Crystals</span><span class="etag">Organogels</span></div>
+    </div>
+    <div class="exp-c">
+      <div class="exp-period">MAR 2009 — DEC 2009</div>
+      <div class="exp-role">Post-Doctoral Researcher</div>
+      <div class="exp-org">Polymeric Bio-materials Laboratory, Dept. of Chemistry, Ewha Womans University, Seoul — under Prof. Byeongmoon Jeong</div>
+      <div class="exp-desc">Cyclodextrin-based polymer-inclusion complexes for drug delivery; hydrogels from triblock copolymers; sol–gel transition mechanisms for biomedical applications.</div>
+      <div class="exp-tags"><span class="etag">Cyclodextrin Chemistry</span><span class="etag">Drug Delivery</span><span class="etag">Hydrogels</span></div>
+    </div>
+    <div class="exp-c">
+      <div class="exp-period">MAY 2003 — MAY 2004</div>
+      <div class="exp-role">Research &amp; Development Chemist</div>
+      <div class="exp-org">E.I.D. Parry, Bangalore, India</div>
+      <div class="exp-desc">Extraction and separation of pesticide-derived plant materials and characterization of the separated components.</div>
+    </div>
+    <div class="exp-c">
+      <div class="exp-period">AUG 2002 — MAR 2003</div>
+      <div class="exp-role">Project Assistant</div>
+      <div class="exp-org">Emami Ltd., Mettupalayam, Pondicherry, India</div>
+      <div class="exp-desc">Analysis of raw materials for cosmetic products; process chemist for shampoo manufacturing.</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- EDUCATION -->
+<section id="edu">
+<div class="w">
+  <div class="sh"><span class="sh-n">02</span><span class="sh-t">Education</span><span class="sh-rule"></span></div>
+  <div class="edu-grid">
+    <div class="edu-c">
+      <div class="edu-deg">Ph.D.</div>
+      <div class="edu-field">Chemistry</div>
+      <div class="edu-inst">Department of Chemistry, CEG, Anna University, Chennai, Tamil Nadu, India</div>
+      <div class="edu-yr">2004 – 2008</div>
+      <div class="edu-note">Thesis: <i>Studies on Arylidene and Oxadiazole based Photo-reactive Liquid Crystalline Polyesters</i><br>Supervisor: Prof. P. Kannan, Polymer Laboratory</div>
+    </div>
+    <div class="edu-c">
+      <div class="edu-deg">M.Sc.</div>
+      <div class="edu-field">Chemistry</div>
+      <div class="edu-inst">Annamalai University, Chidambaram, Tamil Nadu, India</div>
+      <div class="edu-yr">2000 – 2002</div>
+    </div>
+    <div class="edu-c">
+      <div class="edu-deg">B.Sc.</div>
+      <div class="edu-field">Chemistry</div>
+      <div class="edu-inst">National College, Bharathidasan University, Trichy, Tamil Nadu, India</div>
+      <div class="edu-yr">1997 – 2000</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- FUNDING -->
+<section id="fund" class="with-accent">
+<div class="sec-accent" style="width:150px;"><svg viewBox="0 0 130 300"><g stroke-width="1.1">
+  <circle cx="65" cy="40" r="14"/><circle cx="65" cy="40" r="26"/><circle cx="65" cy="40" r="38"/>
+  <circle cx="65" cy="40" r="4" fill="#63A35A" stroke="none"/>
+  <line x1="65" y1="78" x2="65" y2="160"/>
+  <circle cx="65" cy="165" r="14"/><circle cx="65" cy="165" r="26"/>
+  <circle cx="65" cy="165" r="4" fill="#2E4C2A" stroke="none"/>
+  <line x1="65" y1="190" x2="65" y2="240"/>
+  <circle cx="65" cy="250" r="10"/>
+  <circle cx="65" cy="250" r="3" fill="#63A35A" stroke="none"/>
+</g></svg></div>
+<div class="w">
+  <div class="sh"><span class="sh-n">03</span><span class="sh-t">Research Funding — Principal Investigator</span><span class="sh-rule"></span></div>
+  <table class="fund-table">
+    <thead><tr><th>Grant ID</th><th>Period</th><th>Amount (TWD)</th><th>Status</th></tr></thead>
+    <tbody>
+      <tr><td>MOST 110-2221-E-224-034</td><td>2021/08/01 – 2022/07/31</td><td>949,000</td><td><span class="pill-done">Completed</span></td></tr>
+      <tr><td>MOST 111-2221-E-224-040</td><td>2022/08/01 – 2023/07/31</td><td>808,000</td><td><span class="pill-done">Completed</span></td></tr>
+      <tr><td>MOST 112-2221-E-224-014</td><td>2023/08/01 – 2024/07/31</td><td>800,000</td><td><span class="pill-done">Completed</span></td></tr>
+      <tr><td>MOST 113-2221-E-224-005</td><td>2024/08/01 – 2025/07/31</td><td>1,200,000</td><td><span class="pill-done">Completed</span></td></tr>
+    </tbody>
+  </table>
+  <p class="fund-note">All four grants from the Ministry of Science and Technology (MOST) / National Science and Technology Council (NSTC), Taiwan. He also completed an earlier project on liquid crystalline thermosets based on 1,3,4-oxadiazole, funded by the Indian Space Research Organisation (ISRO).</p>
+</div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="pub" class="with-accent">
+<div class="sec-accent" style="width:160px;">
+  <svg viewBox="0 0 140 380"><g stroke-width="1.1">
+    <ellipse cx="70" cy="80" rx="48" ry="16"/><ellipse cx="70" cy="80" rx="48" ry="16" transform="rotate(60 70 80)"/><ellipse cx="70" cy="80" rx="48" ry="16" transform="rotate(120 70 80)"/>
+    <circle cx="70" cy="80" r="6" fill="#63A35A" stroke="none"/>
+    <line x1="70" y1="100" x2="70" y2="180"/>
+    <path d="M30,220 L70,200 L110,220 L110,260 L70,280 L30,260 Z"/>
+    <circle cx="30" cy="220" r="3" fill="#2E4C2A" stroke="none"/><circle cx="110" cy="220" r="3" fill="#2E4C2A" stroke="none"/>
+    <circle cx="30" cy="260" r="3" fill="#63A35A" stroke="none"/><circle cx="110" cy="260" r="3" fill="#63A35A" stroke="none"/>
+    <circle cx="70" cy="200" r="4" fill="#63A35A" stroke="none"/>
+    <circle cx="70" cy="280" r="4" fill="#2E4C2A" stroke="none"/>
+    <line x1="70" y1="280" x2="70" y2="320"/>
+    <line x1="70" y1="320" x2="40" y2="350"/><line x1="70" y1="320" x2="100" y2="350"/>
+    <circle cx="40" cy="350" r="3" fill="#63A35A" stroke="none"/>
+    <circle cx="100" cy="350" r="3" fill="#63A35A" stroke="none"/>
+    <circle cx="70" cy="320" r="3" fill="#2E4C2A" stroke="none"/>
+  </g></svg>
+</div>
+<div class="w">
+  <div class="sh"><span class="sh-n">04</span><span class="sh-t">Publications</span><span class="sh-rule"></span></div>
+  <p class="snote">56 peer-reviewed journal articles · author's name in bold · most recent first</p>
+
+  <div class="pub-yh">2026</div>
+  <div class="pe"><span class="pe-n">[1]</span><div><p class="pe-cite">Ponrasu Thangavel, Iniyan Saravanakumar, Manoj Kumar Sundaram, <b>Balamurugan Rathinam</b>, Vignesh Muthuvijayan, "Biomimetic Multifunctional Hydrogels from Jelly Fig Polysaccharide, Alginate, and Genistein for Enhanced Diabetic Wound Healing," <i>ACS Applied Bio Materials</i>, 2026, 9(7), 3226–3239.</p><div class="pe-m"><span class="mt mif">IF 4.7</span><span class="mt mq">SCIE-Q2 · 22/55</span><a class="pe-doi" href="https://doi.org/10.1021/acsabm.5c01754" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[2]</span><div><p class="pe-cite">Anandha Krishnan Ramasamy, Arun Tamilselvan, Govindaraj Rajamanickam, <b>Balamurugan Rathinam</b>, "Interface-Tailored MWCNT@WO₃/NiCo₂O₄ Heterostructure Electrocatalyst for High-Performance Oxygen Evolution Reaction," <i>Langmuir</i>, 2026, 42(6), 4342–4351.</p><div class="pe-m"><span class="mt mif">IF 3.9</span><span class="mt mq">SCIE-Q2 · 88/239</span><a class="pe-doi" href="https://pubs.acs.org/doi/10.1021/acs.langmuir.5c04122" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[3]</span><div><p class="pe-cite">Anju Pavoor Veedu, Bo-Tau Liu, Vajjiravel Murugesan, <b>Balamurugan Rathinam</b>, "Colorimetric and Fluorometric Sensors for Oxalate: A Comprehensive Review of Chromogenic Materials and Mechanisms," <i>Journal of Environmental Chemical Engineering</i>, 2026, 14(2), 121551.</p><div class="pe-m"><span class="mt mif">IF 7.2</span><span class="mt mq">SCIE-Q1 · 25/176</span><a class="pe-doi" href="https://doi.org/10.1016/j.jece.2026.121551" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[4]</span><div><p class="pe-cite">Rachel Chetri, <b>Balamurugan Rathinam</b>, Rahim Ghadari, Vygintas Jankauskas, Gediminas Kreiza, Kasparas Rakstys, Vytautas Getautis, Ahipa T. N., "Mapping Electronic Structure: Single-Crystal, Optoelectronic, and Electrochemical Studies of D–A–D′ HTM Systems," <i>ACS Energy &amp; Fuels</i>, 2026, 40(9), 4793–4806.</p><div class="pe-m"><span class="mt mif">IF 5.3</span><span class="mt mq">SCIE-Q2 · 75/182</span><a class="pe-doi" href="https://pubs.acs.org/doi/10.1021/acs.energyfuels.5c06100" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[5]</span><div><p class="pe-cite">Anju Pavoor Veedu, Vajjiravel Murugesan, Bo-Tau Liu, <b>Balamurugan Rathinam</b>, "A Simple and Aqua-compatible Hydrazine-Carbothioamide-Based Colorimetric Chemosensor for Efficient and Selective Detection of Cu²⁺," <i>Polyhedron</i>, 2026, 292, 118105.</p><div class="pe-m"><span class="mt mif">IF 2.6</span><span class="mt mq">SCIE-Q2 · 20/43</span><a class="pe-doi" href="https://doi.org/10.1016/j.poly.2026.118105" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[6]</span><div><p class="pe-cite">Bo-Tau Liu, Yu-Fen Chen, Yu-Tang Hong, Rong-Ho Lee, <b>Balamurugan Rathinam</b>, Shu-Chi Huang, Shoaib Siddique, "Multi-Function Passivation of Amino Acid at the Interface of Perovskite and Electron Transport Layer for n-i-p Perovskite Solar Cells," <i>Journal of the Taiwan Institute of Chemical Engineers</i>, 2026, 182, 106571.</p><div class="pe-m"><span class="mt mif">IF 6.3</span><span class="mt mq">SCIE-Q1 · 31/176</span><a class="pe-doi" href="https://doi.org/10.1016/j.jtice.2025.106571" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[7]</span><div><p class="pe-cite">Guruvignesh Senthilkumar, Dillirani Nagarajan, Thanh-Binh Nguyen, <b>Balamurugan Rathinam</b>, Chiu-Wen Chen, Jo-Shu Chang, Cheng-Di Dong, "Sustainable Alginate-Residue Composite Biosorbents from Marine Waste Sargassum siliquosum for High-Efficiency Cr(VI) Removal," <i>Process Biochemistry</i>, 2026, 160, 136–149.</p><div class="pe-m"><span class="mt mif">IF 4.0</span><span class="mt mq">SCIE-Q2 · 109/320</span><a class="pe-doi" href="https://doi.org/10.1016/j.procbio.2025.10.014" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pub-yh">2025</div>
+  <div class="pe"><span class="pe-n">[8]</span><div><p class="pe-cite">Rachel Chetri, <b>Balamurugan Rathinam</b>, Rahim Ghadari, Vygintas Jankauskas, Gediminas Kreiza, Kasparas Rakstys, Vytautas Getautis, Ahipa T. N., "Enhanced Efficiency of n-i-p Perovskite Solar Cells and Defect Passivation Using a Triphenylamine-Based Hole Transporting Interfacial Layer," <i>ACS Applied Energy Materials</i>, 2025, 8(19), 14446–14457.</p><div class="pe-m"><span class="mt mif">IF 5.6</span><span class="mt mq">SCIE-Q2 · 68/182</span><a class="pe-doi" href="https://pubs.acs.org/doi/10.1021/acsaem.5c02115" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[9]</span><div><p class="pe-cite">Ponrasu Thangavel, Iniyan Saravanakumar, Chelladurai Karthikeyan Balavigneswaran, Manoj Kumar Sundaram, <b>Rathinam Balamurugan</b>, Vignesh Muthuvijayan, "Lauric Acid-Loaded Biomimetic Jelly Fig Pectin Hydrogel Accelerates Wound Healing in Diabetic Rats," <i>International Journal of Biological Macromolecules</i>, 2025, 294, 139484.</p><div class="pe-m"><span class="mt mif">IF 7.7</span><span class="mt mq">SCIE-Q1 · 6/74</span><a class="pe-doi" href="https://doi.org/10.1016/j.ijbiomac.2025.139484" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[10]</span><div><p class="pe-cite">Balasubramani Ravindran, Madhappan Shanthamoorthy, et al., <b>Balamurugan Rathinam</b>, "Tungsten Diselenide WSe₂@PVP Polymer Composite Supercapacitors: Development of Energy Storage Capabilities," <i>Polymers for Advanced Technologies</i>, 2025, 36, e70157.</p><div class="pe-m"><span class="mt mif">IF 3.1</span><span class="mt mq">SCIE-Q2 · 40/95</span><a class="pe-doi" href="https://onlinelibrary.wiley.com/doi/epdf/10.1002/pat.70157" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pub-yh">2024</div>
+  <div class="pe"><span class="pe-n">[11]</span><div><p class="pe-cite">Janet Joshiba Ganesan, Dillirani Nagarajan, <b>Balamurugan Rathinam</b>, Jia-Ren Chang Chien, "Low-Carbon Biofuels from Macroalgae Towards a Sustainable Circular Bioeconomy," <i>Biomass and Bioenergy</i>, 2024, 190, 107389.</p><div class="pe-m"><span class="mt mif">IF 5.8</span><span class="mt mq">SCIE-Q1 · Agri. Eng. 3/20</span><a class="pe-doi" href="https://doi.org/10.1016/j.biombioe.2024.107389" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[12]</span><div><p class="pe-cite">Bo-Tau Liu, Yu-She Huang, I-Ru Chen, Rong-Ho Lee, <b>Balamurugan Rathinam</b>, "Pinhole Patching by Free Radicals for Highly Efficient Perovskite Solar Cells Fabricated in High-Moisture Environments," <i>ACS Applied Energy Materials</i>, 2024, 7(6), 2189–2196.</p><div class="pe-m"><span class="mt mif">IF 6.4</span><span class="mt mq">SCIE-Q2 · 40/119</span><a class="pe-doi" href="https://doi.org/10.1021/acsaem.3c02887" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[13]</span><div><p class="pe-cite">Isao Mizota, Toshihiro Yamamoto, Selvam Kaliyamoorthy, Makoto Shimizu, <b>Balamurugan Rathinam</b>, Bo-Tau Liu, et al., "Synthesis of Dicarboxylic Acids Comprising an Ether Linkage for High-Performance Aluminum Electrolyte Capacitors," <i>ACS Omega</i>, 2024, 9(9), 10628–10639.</p><div class="pe-m"><span class="mt mif">IF 4.1</span><span class="mt mq">SCIE-Q2 · 68/178</span><a class="pe-doi" href="https://doi.org/10.1021/acsomega.3c09089" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[14]</span><div><p class="pe-cite">Bo-Tau Liu, Jin-Ci Syu, Isao Mizota, <b>Balamurugan Rathinam</b>, I-Ru Chen, Yi-Ting Lu, "Hydrophilic Ligand Exchange Induces Improved Upconversion Nanoparticle Incorporation in Dye-Sensitized Solar Cells with Efficiency Exceeding 8%," <i>ACS Applied Energy Materials</i>, 2024, 7(3), 965–973.</p><div class="pe-m"><span class="mt mif">IF 6.4</span><span class="mt mq">SCIE-Q2 · 40/119</span><a class="pe-doi" href="https://pubs.acs.org/doi/10.1021/acsaem.3c02263" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[15]</span><div><p class="pe-cite">Ramkumar Vanaraj, Subburayan Manickavasagam Suresh Kumar, Gopiraman Mayakrishnan, <b>Balamurugan Rathinam</b>, Seong Cheol Kim, "A Current Trend in Efficient Biopolymer Coatings for Edible Fruits to Enhance Shelf Life," <i>Polymers</i>, 2024, 16, 2639.</p><div class="pe-m"><span class="mt mif">IF 4.7</span><span class="mt mq">SCIE-Q1 · 19/95</span><a class="pe-doi" href="https://doi.org/10.3390/polym16182639" target="_blank">doi ↗</a></div></div></div>
+
+  <div class="pe"><span class="pe-n">[16]</span><div><p class="pe-cite">Vajjiravel Murugesan, <b>Balamurugan Rathinam</b>, "Curcumin-Assisted Synthesis of MoS₂ Nanoparticles as an Electron Transport Material in Perovskite Solar Cells," <i>Micromachines</i>, 2024, 15(7), 840.</p></div></div>
+
+  <div class="pe"><span class="pe-n">[17]</span><div><p class="pe-cite">Ramkumar Vanaraj, Vajjiravel Murugesan, <b>Balamurugan Rathinam</b>, "The Role of Optimal Electron Transfer Layers for Highly Efficient Perovskite Solar Cells — A Systematic Review," <i>Micromachines</i>, 2024, 15(7), 859.</p></div></div>
+
+  <details class="arch">
+    <summary>View 38 earlier publications (2006 – 2024)</summary>
+    <div class="arch-body">
+      <div class="pub-yh">2023</div>
+      <div class="pe"><span class="pe-n">[18]</span><div><p class="pe-cite"><b>Balamurugan Rathinam</b>, Bo-Tau Liu, Dillirani Nagarajan, Selvam Kaliyamoorthy, "Systematic Analysis of Colorimetric and Fluorescent Sensors for the Detection of Tin Ions," <i>J. Taiwan Inst. Chem. Eng.</i>, 2023, 147, 104909.</p></div></div>
+      <div class="pe"><span class="pe-n">[19]</span><div><p class="pe-cite"><b>Balamurugan Rathinam</b>, Maniyazagan Munisamy, et al., "β-Cyclodextrin-Encapsulated Rhodamine Derivatives Core–Shell Microspheres-Based Fluorescent Sensor for Au³⁺," <i>Micromachines</i>, 2023, 14, 1443.</p></div></div>
+      <div class="pub-yh">2022</div>
+      <div class="pe"><span class="pe-n">[20]</span><div><p class="pe-cite">Bo-Tau Liu, Dillirani Nagarajan, Selvam Kaliyamoorthy, <b>Rathinam Balamurugan</b>, "Citrate Functionalized Zirconium-Based MOF for Fluorescent Detection of Ciprofloxacin in Aqueous Media," <i>Micromachines</i>, 2022, 13(12), 2097.</p></div></div>
+      <div class="pe"><span class="pe-n">[21]</span><div><p class="pe-cite"><b>Rathinam Balamurugan</b>, Vajjiravel Murugesan, Bo-Tau Liu, "Fluorescent 'OFF–ON' Sensors for the Detection of Sn²⁺ Ions Based on Amine-Functionalized Rhodamine 6G," <i>Chemosensors</i>, 2022, 10(2), 69.</p></div></div>
+      <div class="pub-yh">2021</div>
+      <div class="pe"><span class="pe-n">[22]</span><div><p class="pe-cite"><b>Balamurugan</b>, Bo-Tau Liu, "Highly Efficient Probe of Dinuclear Zinc Complex for Selective Detection of Oxalic Acid," <i>J. Taiwan Inst. Chem. Eng.</i>, 2021, 127, 349–356. <i>(TwIChE 2022 Outstanding Paper Award)</i></p></div></div>
+      <div class="pe"><span class="pe-n">[23]</span><div><p class="pe-cite"><b>Rathinam Balamurugan</b>, Bo-Tau Liu, "Thermal and Optical Properties of Predesigned Azobenzene-Cholesteryl Based Eutectic Gels," <i>J. Innovative Technology</i>, 2021.</p></div></div>
+      <div class="pub-yh">2020</div>
+      <div class="pe"><span class="pe-n">[24]</span><div><p class="pe-cite">Bo-Tau Liu, Bo-Wei Guo, <b>Rathinam Balamurugan</b>, "Effect of Polyethylene Glycol Incorporation in Electron Transport Layer on Photovoltaic Properties of Perovskite Solar Cells," <i>Nanomaterials</i>, 2020, 10, 1753.</p></div></div>
+      <div class="pe"><span class="pe-n">[25]</span><div><p class="pe-cite"><b>Rathinam Balamurugan</b>, Zheng Yung Huang, Bo-Tau Liu, "Curcumin-Derived One- and Two-Component Organogelators and Their Performance as Template for the Synthesis of Silver Nanoparticles," <i>Arabian Journal of Chemistry</i>, 2020, 13(6), 5679–5690.</p></div></div>
+      <div class="pe"><span class="pe-n">[26]</span><div><p class="pe-cite">Yung Huang, <b>Rathinam Balamurugan</b>, Bo-Tau Liu, "Synthesis of Curcumin Derivative for Ethylene Diamine Sensing," <i>J. Innovative Technology</i>, 2020, 2, 9–13.</p></div></div>
+      <div class="pub-yh">2019</div>
+      <div class="pe"><span class="pe-n">[27]</span><div><p class="pe-cite">Chien-Jui Cheng, <b>Rathinam Balamurugan</b>, Bo-Tau Liu, "Enhanced Efficiencies of Perovskite Solar Cells by Incorporating Silver Nanowires into the Hole Transport Layer," <i>Micromachines</i>, 2019, 10, 682.</p></div></div>
+      <div class="pe"><span class="pe-n">[28]</span><div><p class="pe-cite">Pei-Shan Li, <b>Rathinam Balamurugan</b>, Bo-Tau Liu, Rong-Ho Lee, Hsueh-Tao Chou, "MAPbI₃ Incorporated with Carboxyl Group Chelated Titania for Planar Perovskite Solar Cells in Low-Temperature Process," <i>Nanomaterials</i>, 2019, 9, 908.</p></div></div>
+      <div class="pe"><span class="pe-n">[29]</span><div><p class="pe-cite"><b>Rathinam Balamurugan</b>, Zheng-Yung Huang, Bo-Tau Liu, "The Effect of Substituents on Thermal and Optical Properties of Azobenzene-Cholesteryl Derivatives," <i>J. Innovative Technology</i>, 2019, 1, 69–75.</p></div></div>
+      <div class="pub-yh">2018</div>
+      <div class="pe"><span class="pe-n">[30]</span><div><p class="pe-cite"><b>Rathinam Balamurugan</b>, Jui-Hsiang Liu, Bo-Tao Liu, "A Review of Recent Developments in Fluorescent Sensors for the Selective Detection of Palladium Ions," <i>Coordination Chemistry Reviews</i>, 2018, 376, 196–224.</p></div></div>
+      <div class="pub-yh">2017</div>
+      <div class="pe"><span class="pe-n">[31]</span><div><p class="pe-cite">Sheng-Yang Kuo, Chun-Yen Liu, <b>Rathinam Balamurugan</b>, Yan-Song Zhang, Sri Fitriyani, Jui Hsiang Liu, "Dual-Responsive ALS-Type Organogelators Based on Azobenzene-Cholesteryl Conjugates," <i>New Journal of Chemistry</i>, 2017, 41, 15555–15563.</p></div></div>
+      <div class="pe"><span class="pe-n">[32]</span><div><p class="pe-cite">Yan-Song Zhang, <b>Rathinam Balamurugan</b>, Jian-Chin Lin, S. Fitriyani, Jui-Hsiang Liu, Alexander Emelyanenko, "Pd²⁺ Fluorescent Sensors Based on Rhodamine Derivatives with Improved Water Solubility via β-Cyclodextrin Complexes," <i>Analyst</i>, 2017, 142, 1536.</p></div></div>
+      <div class="pub-yh">2016</div>
+      <div class="pe"><span class="pe-n">[33]</span><div><p class="pe-cite"><b>Rathinam Balamurugan</b>, Wen-I Chang, YS Zhang, S. Fitriyani, Jui-Hsiang Liu, "Turn-On Fluorescent Chemosensor Based on a Tripodal Amine-Rhodamine Conjugate for the Selective Detection of Zinc Ions," <i>Analyst</i>, 2016, 141, 5456–5462.</p></div></div>
+      <div class="pe"><span class="pe-n">[34]</span><div><p class="pe-cite"><b>Rathinam Balamurugan</b>, YS Zhang, S. Fitriyani, Jui-Hsiang Liu, "Click Chemistry-Assisted, Bis-Cholesteryl-Appended, Isosorbide-Based, Dual-Responsive Organogelators," <i>Soft Matter</i>, 2016, 12, 5214–5223.</p></div></div>
+      <div class="pe"><span class="pe-n">[35]</span><div><p class="pe-cite"><b>Rathinam Balamurugan</b>, Jui-Hsiang Liu, "A Review of the Fabrication of Photonic Bandgap Materials Based on Cholesteric Liquid Crystals," <i>Reactive and Functional Polymers</i>, 2016, 105, 9–34.</p></div></div>
+      <div class="pub-yh">2015</div>
+      <div class="pe"><span class="pe-n">[36]</span><div><p class="pe-cite">MF Rizkiana, R. Balamurugan, JH. Liu, "The Effect of Meta Versus Para Substitution on Aggregation of Bis-Cholesteryl Appended 2,6-Disubstituted Pyridine Gelators," <i>New Journal of Chemistry</i>, 2015, 39, 6068–6075.</p></div></div>
+      <div class="pub-yh">2014</div>
+      <div class="pe"><span class="pe-n">[37]</span><div><p class="pe-cite"><b>Rathinam Balamurugan</b>, Wu Kai-Ming, Chih-Chieh Chien, Jui-Hsiang Liu, "Structure-Property Relationships of Symmetrical and Asymmetrical Azobenzene Derivatives as Gelators," <i>Soft Matter</i>, 2014, 10, 8963–8970.</p></div></div>
+      <div class="pub-yh">2013</div>
+      <div class="pe"><span class="pe-n">[38]</span><div><p class="pe-cite"><b>Balamurugan R</b>, Chih-Chieh Chien, Kai-Ming Wu, Yi-Hong Chiu, Jui-Hsiang Liu, "A Depropargylation-Triggered Fluorescence 'Turn-On' Probe for Pd²⁺ Based on a Bispropargylamine–Rhodamine Conjugate," <i>Analyst</i>, 2013, 138, 1564–1569.</p></div></div>
+      <div class="pe"><span class="pe-n">[39]</span><div><p class="pe-cite"><b>Balamurugan R</b>, Chih-Chieh Chien, Bo-Cheng Chen, Jui-Hsiang Liu, "Fluorogenic and Chromogenic Detection of Cu²⁺ and Fe³⁺ Species in Aqueous Media by Rhodamine-Triazole Conjugate," <i>Tetrahedron</i>, 2013, 69, 235–241.</p></div></div>
+      <div class="pub-yh">2011</div>
+      <div class="pe"><span class="pe-n">[40]</span><div><p class="pe-cite">Jui-Hsiang Liu, Yen-Ling Chou, <b>Rathinam Balamurugan</b>, Kai-Hsin Tien, Wen-Tung Chuang, Ming-Zu Wu, "Optical Properties of Chiral Nematic Side-Chain Copolymers Bearing Cholesteryl and Azobenzene Building Blocks," <i>J. Polym. Sci. Part A</i>, 2011, 49, 770–780.</p></div></div>
+      <div class="pub-yh">2010</div>
+      <div class="pe"><span class="pe-n">[41]</span><div><p class="pe-cite"><b>Balamurugan R</b>, Kannan P, "Photoisomerization Behavior of Bisbenzylidene and 1,3,4-Oxadiazole-Based Liquid Crystalline Polyesters," <i>Journal of Applied Polymer Science</i>, 2010, 116, 1902–1912.</p></div></div>
+      <div class="pe"><span class="pe-n">[42]</span><div><p class="pe-cite">Deepa G, <b>Balamurugan R</b>, Kannan P, "Photoactive Liquid Crystalline Polyesters Based on Bisbenzylidene and Pyridine Moieties," <i>Journal of Molecular Structure</i>, 2010, 963(2-3), 219–227.</p></div></div>
+      <div class="pub-yh">2009</div>
+      <div class="pe"><span class="pe-n">[43]</span><div><p class="pe-cite"><b>Balamurugan R</b>, Kannan P, "Synthesis and Properties of a Liquid Crystalline Thermoset Epoxy Resin Containing 1,3,4-Oxadiazole Groups," <i>High Performance Polymers</i>, 2009, 21(3), 251–264.</p></div></div>
+      <div class="pe"><span class="pe-n">[44]</span><div><p class="pe-cite">Jayalatha D, <b>Balamurugan R</b>, Kannan P, "Synthesis and Characterization of Benzylidene and Azobenzene Based Photochromic Liquid Crystalline Polymers," <i>High Performance Polymers</i>, 2009, 21(2), 139–154.</p></div></div>
+      <div class="pub-yh">2008</div>
+      <div class="pe"><span class="pe-n">[45]</span><div><p class="pe-cite"><b>Balamurugan R</b>, Kannan P, "Photoreactive Main Chain Liquid Crystalline Polyesters Containing Oxadiazole and Bis(benzylidene)Cycloalkanone Units," <i>J. Polym. Sci. Part A</i>, 2008, 46, 5760–5775.</p></div></div>
+      <div class="pe"><span class="pe-n">[46]</span><div><p class="pe-cite">Jayalatha D, <b>Balamurugan R</b>, Kannan P, "Novel Photocrosslinkable Liquid Crystalline Polymers Containing Vanillylidene Cycloalkanones and Azobenzene Units," <i>Liquid Crystals</i>, 2008, 35(3), 275–285.</p></div></div>
+      <div class="pub-yh">2007</div>
+      <div class="pe"><span class="pe-n">[47]</span><div><p class="pe-cite">Mohan Kumar R, <b>Balamurugan R</b>, Kannan P, "Investigation of Liquid Crystalline and Photocrosslinkable Poly[4-x-phenyl-4-(m-methacryloyloxyalkyloxy)cinnamate]s," <i>Polymer International</i>, 2007, 56, 1230–1239.</p></div></div>
+      <div class="pub-yh">2006</div>
+      <div class="pe"><span class="pe-n">[48]</span><div><p class="pe-cite">Srinivasan P, Kanagasekaran T, Vijayan N, <b>Balamurugan R</b>, Charles Sathiya Prakash A.R., Kannan P, Gopalakrishnan R, Ramasamy P, "Structural, Dielectric and Optical Properties of N-(2-chlorophenyl)-(1-propanamide) (NCP) Single Crystals," <i>Journal of Crystal Growth</i>, 2006, 297, 372–381.</p></div></div>
+      <div class="pub-yh">2024 (additional)</div>
+      <div class="pe"><span class="pe-n">[49]</span><div><p class="pe-cite">Vajjiravel Murugesan, Elumalai Marimuthu, <b>Balamurugan Rathinam</b>, Jagannathan Karthikeyan, Ezhilselvi Varathan, "Ultrasonic Mediated Dual-Site Phase Transfer Catalyzed Polymerization of N-Butyl Isatin — A Kinetic Study," <i>Journal of Macromolecular Science, Part A</i>, 2024, 165–174.</p><div class="pe-m"><a class="pe-doi" href="https://doi.org/10.1080/10601325.2024.2310582" target="_blank">doi ↗</a></div></div></div>
+      <div class="pe"><span class="pe-n">[50]</span><div><p class="pe-cite">Thangavel Ponrasu, Iniyan Saravanakumar, Sundaram Manoj Kumar, <b>Balamurugan Rathinam</b>, Vignesh Muthuvijayan, "Jelly Fig (Ficus awkeotsang Makino) Polysaccharide-Based Bioactive 3D Scaffold for Improved Vascularization and Skin Tissue Engineering," <i>Int'l J. Biological Macromolecules</i>, 2024, 259, 129199.</p></div></div>
+      <div class="pe"><span class="pe-n">[51]</span><div><p class="pe-cite">Bharatraj Kasi, Jagannathan Karthikeyan, Neelakandan Kaliaperumal, <b>Balamurugan Rathinam</b>, Vajjiravel Murugesan, "Synthesis and Investigation of Optical, Electrochemical and Thermal Properties of Thiophene and Thieno[3,2-b]thiophene Linked with Modified 2,4-Thiazolidinedione Copolymers," <i>Colloid and Polymer Science</i>, 2025, 303, 469.</p><div class="pe-m"><span class="mt mif">IF 2.2</span><span class="mt mq">SCIE-Q3</span><a class="pe-doi" href="https://link.springer.com/article/10.1007/s00396-024-05360-w" target="_blank">doi ↗</a></div></div></div>
+      <div class="pe"><span class="pe-n">[52–55]</span><div><p class="pe-cite">Subburayan Manickavasgam Suresh Kumar et al., <b>Balamurugan Rathinam</b>, "Hybrid Epoxy Composites Reinforced with Coconut Sheath and Basalt Fibres," <i>Journal of Polymer Materials</i>, 2024, 41(4), 207–218. · Manivasagam Vishwa Rohini et al., "Enhancing the Shelf Life of Edible Musa Acuminata with Biopolymer Coating," <i>J. Polymer Materials</i>, 2024, 41(3), 159–178. · Vajjiravel Murugesan, Dillirani Nagarajan, <b>Balamurugan Rathinam</b>, "Systematic Review on Algal Meal as Aquaculture Feed," <i>J. Innovative Technology</i>, 2025. · Madheswaran Balamurugan et al., "Silver Decorated Polyethyleneimine Coated Iron Oxide Nanoparticles and Anticancer Activities." <i>Under review.</i></p></div></div>
+    </div>
+  </details>
+</div>
+</section>
+
+<!-- CONFERENCES -->
+<section id="conf">
+<div class="w">
+  <div class="sh"><span class="sh-n">05</span><span class="sh-t">Conference Presentations</span><span class="sh-rule"></span></div>
+  <p class="snote">19 presentations across Taiwan, India, Thailand, Malaysia, and Japan</p>
+  <div class="cf-entry"><span class="cf-n">[1]</span><div><div class="cf-title">"Fluorescent Chemosensors for the Selective Detection of Organic Molecules"</div><div class="cf-detail">IUPAC 2025: 50th World Chemistry Congress (50WCC) · Kuala Lumpur, Malaysia · July 14–19, 2025</div></div></div>
+  <div class="cf-entry"><span class="cf-n">[2]</span><div><div class="cf-title">"Passivation Strategies for Highly Efficient Perovskite Solar Cells"<span class="cf-fmt">Oral</span></div><div class="cf-detail">International Conference on Futuristic Materials for Sustainable Energy Applications (ICFMSE-24) · Erode Sengunthar Engineering College, India · July 25–26, 2024</div></div></div>
+  <div class="cf-entry"><span class="cf-n">[3]</span><div><div class="cf-title">"Development of Fluorescent Sensor for the Selective Detection of Oxalic Acid"<span class="cf-fmt">Poster</span></div><div class="cf-detail">29th BEST Conference &amp; International Symposium on Biotechnology and Biochemical Engineering · National Penghu University of Science and Technology, Taiwan · June 21–23, 2024</div></div></div>
+  <div class="cf-entry"><span class="cf-n">[4]</span><div><div class="cf-title">"Turn-On Fluorescent Sensor for Oxalic Acid Based on Dinuclear Zinc Complex"<span class="cf-fmt">Oral</span></div><div class="cf-detail">International Conference on Frontier Areas in Chemical Technologies (FACT-2024) · Alagappa University, India · March 22–23, 2024</div></div></div>
+  <div class="cf-entry"><span class="cf-n">[5]</span><div><div class="cf-title">"Low Molecular Weight Organogelators and Their Supramolecular Self-Assemblies"<span class="cf-fmt">Invited</span></div><div class="cf-detail">International Conference on Biomaterials, Biodegradable and Biomimetics (ICBBB-2024) · Scott Christian College, Tirunelveli, India · January 23, 2024</div></div></div>
+  <div class="cf-entry"><span class="cf-n">[6]</span><div><div class="cf-title">"Curcumin-Derived Template-Assisted Synthesis of MoS₂ as ETL and Passivation Strategies for Perovskite Solar Cells"</div><div class="cf-detail">International Conference on Distributed Generation and Sustainable Energy (ICDGSE-23) · Coimbatore, India · July 16, 2023</div></div></div>
+  <details class="arch">
+    <summary>View 13 earlier presentations (2006 – 2022)</summary>
+    <div class="arch-body">
+      <div class="cf-entry"><span class="cf-n">[7]</span><div><div class="cf-title">"Rhodamine-Derived Dinuclear Zinc Complex as a Fluorescent Probe for Selective Detection of Oxalic Acid"</div><div class="cf-detail">Annual Meeting of the Polymer Society · National Chin-Yi University of Technology, Taichung, Taiwan · January 18–19, 2022</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[8]</span><div><div class="cf-title">"Curcumin-Derived Organo-Gelators and Their Applications Towards Synthesis of Silver Nanoparticles"<span class="cf-fmt">Oral</span></div><div class="cf-detail">67th Anniversary Meeting of the Chemical Engineering Society of Taiwan (2020 TwIChE) · National Tsing Hua University, Hsinchu · October 23–24, 2020</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[9]</span><div><div class="cf-title">"Isosorbide and Cholesteryl Based Dual Responsive Organogelators and Their Self-Assemblies"<span class="cf-fmt">Oral</span></div><div class="cf-detail">2017 Annual Meeting of the Polymer Society · National Chung Hsing University, Taichung · January 13–14, 2017</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[10]</span><div><div class="cf-title">"Thermal and Photo Induced Sol-Gel Transition Phase Transitions of Azobenzene-Cholesteryl Derivatives"<span class="cf-fmt">Oral</span></div><div class="cf-detail">MACRO-2014 · Chiang Mai, Thailand · July 6–11, 2014</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[11]</span><div><div class="cf-title">"Synthesis and Characterization of Alkyne-Rhodamine Conjugates for the Selective Detection of Pd²⁺"<span class="cf-fmt">Poster</span></div><div class="cf-detail">13th Pacific Polymer Conference (PPC-13) · Kaohsiung, Taiwan · November 17–22</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[12]</span><div><div class="cf-title">"A Depropargylation-Triggered Fluorescence 'Turn-On' Probe for the Detection of Pd²⁺"<span class="cf-fmt">Poster</span></div><div class="cf-detail">Japan-Taiwan Bilateral Workshop (JTBW 2013) · October 2–5, 2013</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[13]</span><div><div class="cf-title">"A Novel Colorimetric and Fluorescence Chemosensor for Cu(II), Fe(III) and Acetate Ions Using Bistriazole-Rhodamine B Conjugate"<span class="cf-fmt">Oral</span></div><div class="cf-detail">Japan-Taiwan Bilateral Workshop on Nano-Science · National Cheng Kung University, Tainan · November 21–22, 2011</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[14]</span><div><div class="cf-title">"Synthesis and Characterization of Phosphaphenanthrene and [1,2,3]-Triazole Based Photoreactive Mainchain Liquid Crystals"<span class="cf-fmt">Oral</span></div><div class="cf-detail">PACChE-2010 · Taipei, Taiwan · October 5–8, 2010</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[15]</span><div><div class="cf-title">"Photoreactive Main Chain Liquid Crystalline Polyesters Containing Bis(benzylidene)acetone as Mesogen"</div><div class="cf-detail">NCRTPST-2008 · PSG College of Technology, Coimbatore, India · November 21–22, 2008</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[16]</span><div><div class="cf-title">"Liquid Crystalline-cum-Photocrosslinkable Polyesters Containing Oxadiazole and Bis(benzylidene)cycloalkanone Units"</div><div class="cf-detail">15th National Conference on Liquid Crystals · Indian Institute of Science, Bangalore · October 13–15, 2008</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[17]</span><div><div class="cf-title">Workshop Participant — "Recent Trends in Polymer"</div><div class="cf-detail">Department of Chemistry, Anna University, Chennai · February 1–2, 2007</div></div></div>
+      <div class="cf-entry"><span class="cf-n">[18–19]</span><div><div class="cf-title">"Investigation on Liquid Crystalline Thermoset Based on Oxadiazole Containing Diepoxide with Amine Curing Agents"<span class="cf-fmt">Oral</span></div><div class="cf-detail">MACRO-2006 · National Chemical Laboratory, Pune · December 17–20, 2006. Also presented at NCRTPST-2006 · PSG College of Technology, Coimbatore · July 14–15, 2006.</div></div></div>
+    </div>
+  </details>
+</div>
+</section>
+
+<!-- AWARDS -->
+<section id="aw">
+<div class="w">
+  <div class="sh"><span class="sh-n">06</span><span class="sh-t">Awards, Honors &amp; Professional Service</span><span class="sh-rule"></span></div>
+  <div class="subh">Awards &amp; Fellowships</div>
+  <div class="aw-grid">
+    <div class="aw-c"><span class="aw-yr">2024</span><div class="aw-text"><b>Excellent Teaching Award</b> — National Yunlin University of Science and Technology, 7 December 2024</div></div>
+    <div class="aw-c"><span class="aw-yr">2024</span><div class="aw-text"><b>Asia's Best Researcher Award</b> — International Congress for Research Excellence (ICRE), Trichy, Tamil Nadu, India, 16 March 2024</div></div>
+    <div class="aw-c"><span class="aw-yr">2022</span><div class="aw-text"><b>Outstanding Paper Award</b> — Taiwan Institute of Chemical Engineers (TwIChE-2022) for top paper in <i>J. Taiwan Inst. Chem. Eng.</i>, 2021, Vol. 127, 349–356</div></div>
+    <div class="aw-c"><span class="aw-yr">MoE</span><div class="aw-text"><b>Academic Teaching Rank Accreditation Certificate</b> (Associate Professor) — Ministry of Education, Taiwan</div></div>
+    <div class="aw-c"><span class="aw-yr">2008</span><div class="aw-text"><b>Senior Research Fellowship</b> — Council of Scientific and Industrial Research (CSIR), India, from April 2008</div></div>
+  </div>
+  <div class="subh">Editorial &amp; Professional Service</div>
+  <div class="aw-grid">
+    <div class="aw-c"><span class="aw-yr">2024–25</span><div class="aw-text">Guest Editor, Special Issue <i>Perovskite Solar Cells</i> — Micromachines (MDPI)</div></div>
+    <div class="aw-c"><span class="aw-yr">2022–23</span><div class="aw-text">Guest Editor, Special Issue <i>Organic Chemistry and Nanotechnology</i> — Micromachines (MDPI)</div></div>
+    <div class="aw-c"><span class="aw-yr">—</span><div class="aw-text">Editorial Board Member — Discovery Chemistry, Springer</div></div>
+    <div class="aw-c"><span class="aw-yr">—</span><div class="aw-text">Editorial Board Member — Global Journal of Chemical Sciences</div></div>
+  </div>
+  <div class="subh">Professional Memberships</div>
+  <div class="aw-grid">
+    <div class="aw-c"><span class="aw-yr">—</span><div class="aw-text">Life Member, Indian Liquid Crystal Society</div></div>
+    <div class="aw-c"><span class="aw-yr">—</span><div class="aw-text">Member, Chinese Chemical Society</div></div>
+    <div class="aw-c"><span class="aw-yr">—</span><div class="aw-text">Member, Taiwan Institute of Chemical Engineers</div></div>
+    <div class="aw-c"><span class="aw-yr">—</span><div class="aw-text">Honorable Member, Taiwan Education Center in India (TEC), National Tsing Hua University</div></div>
+  </div>
+</div>
+</section>
+
+<!-- TEACHING -->
+<section id="teach">
+<div class="w">
+  <div class="sh"><span class="sh-n">07</span><span class="sh-t">Teaching &amp; Mentorship</span><span class="sh-rule"></span></div>
+  <div class="teach-s">
+    <div class="ts"><div class="ts-n">18</div><div class="ts-l">Teaching credits / year</div></div>
+    <div class="ts"><div class="ts-n">15+</div><div class="ts-l">Graduate students mentored since 2018</div></div>
+    <div class="ts"><div class="ts-n">3/yr</div><div class="ts-l">Undergraduate projects guided since 2018</div></div>
+  </div>
+  <p class="snote" style="margin-bottom:16px;">One Master's student has graduated under supervision as co-advisor. Courses taught at YunTech (from semester 106-2 onward):</p>
+  <div class="course-g">
+    <div class="ci"><span class="ci-en">Engineering Research Discussion</span><span class="ci-cn">工程研究討論</span></div>
+    <div class="ci"><span class="ci-en">Inorganic Materials</span><span class="ci-cn">無機材料</span></div>
+    <div class="ci"><span class="ci-en">Organic Chemistry</span><span class="ci-cn">有機化學</span></div>
+    <div class="ci"><span class="ci-en">Chemistry in Everyday Life</span><span class="ci-cn">生活化學</span></div>
+    <div class="ci"><span class="ci-en">Nanochemistry</span><span class="ci-cn">奈米化學</span></div>
+    <div class="ci"><span class="ci-en">Application of Chemistry on Engineering</span><span class="ci-cn">化學在工程上的應用</span></div>
+    <div class="ci"><span class="ci-en">Green Technology</span><span class="ci-cn">綠色科技</span></div>
+    <div class="ci"><span class="ci-en">Special Topics on Green Chemistry <span class="ci-grad">GRAD</span></span><span class="ci-cn">綠色化學特論</span></div>
+    <div class="ci"><span class="ci-en">Advanced Chemical Materials</span><span class="ci-cn">先進的化學材料</span></div>
+    <div class="ci"><span class="ci-en">Chemistry of Cosmetics</span><span class="ci-cn">化妝品中的綠色化學</span></div>
+    <div class="ci"><span class="ci-en">Advanced Polymer Chemistry <span class="ci-grad">GRAD</span></span><span class="ci-cn">高等高分子化學</span></div>
+    <div class="ci"><span class="ci-en">Special Topics on Elastomeric Materials <span class="ci-grad">GRAD</span></span><span class="ci-cn">橡膠材料特論</span></div>
+    <div class="ci"><span class="ci-en">Environmental Chemistry</span><span class="ci-cn">環境化學</span></div>
+  </div>
+</div>
+</section>
+
+<!-- EXPERTISE -->
+<section id="instr">
+<div class="w">
+  <div class="sh"><span class="sh-n">08</span><span class="sh-t">Technical Expertise &amp; Instrumentation</span><span class="sh-rule"></span></div>
+  <div class="instr-g">
+    <div class="ig"><div class="ig-ico">IR</div><div><div class="ig-name">FT-IR Spectrophotometer</div><div class="ig-desc">Nicolet Avatar 360</div></div></div>
+    <div class="ig"><div class="ig-ico">NMR</div><div><div class="ig-name">NMR Spectrometer</div><div class="ig-desc">250 MHz</div></div></div>
+    <div class="ig"><div class="ig-ico">UV</div><div><div class="ig-name">UV-Vis Spectrophotometer</div><div class="ig-desc">Shimadzu UV-1601</div></div></div>
+    <div class="ig"><div class="ig-ico">POM</div><div><div class="ig-name">Heating Stage Optical Polarized Microscope</div><div class="ig-desc">Euromax &amp; Olympus (HOPM)</div></div></div>
+    <div class="ig"><div class="ig-ico">TGA</div><div><div class="ig-name">Thermogravimetric Analyzer</div><div class="ig-desc">TGA</div></div></div>
+    <div class="ig"><div class="ig-ico">DSC</div><div><div class="ig-name">Differential Scanning Calorimeter</div><div class="ig-desc">DSC</div></div></div>
+  </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact-s">
+<div class="w">
+  <div class="contact-ey">Get in Touch</div>
+  <div class="contact-h">Open to collaboration.</div>
+  <p class="contact-p">Department of Chemical and Materials Engineering, National Yunlin University of Science and Technology, Yunlin 64002, Taiwan.</p>
+  <a class="btn-a" href="mailto:baladiary@gmail.com">✉ baladiary@gmail.com</a>
+</div>
+</section>
+
+<footer>Dr. Balamurugan Rathinam (甘巴拉) · Associate Professor · National Yunlin University of Science and Technology · Taiwan</footer>
+
+</body>
+</html>
